@@ -2,7 +2,7 @@ Logical: CancerConditionAtDiagnosis
 Id: CancerConditionAtDiagnosis
 Title: "CancerConditionAtDiagnosis"
 Description: """
-Logical model representing the cancer condition at first diagnosis, capturing initial tumour characteristics and the diagnostic context that initiates the cancer journey. Derived from [Cancer_Common_Logical_Model_20261123.xlsx](https://github.com/hl7-eu/cancer-common/raw/refs/heads/master/_sources/Cancer_Common_Logical_Model_20261123.xlsx) (sheet CancerConditionAtDiagnosis).
+Logical model representing the cancer condition at first diagnosis, capturing initial tumour characteristics and the diagnostic context that initiates the cancer journey. Derived from [Cancer_Common_Logical_Model_20261228.xlsx](https://github.com/hl7-eu/cancer-common/raw/refs/heads/master/_sources/Cancer_Common_Logical_Model_20261228.xlsx) (sheet CancerConditionAtDiagnosis).
 
 For guidance on how this logical model maps to HL7 FHIR and OMOP, refer to the [FHIR Model Map](fhirmap-cancerconditionatdiagnosis.html)
 and [OMOP Model Map](omopmap-cancerconditionatdiagnosis.html) pages.
@@ -19,7 +19,7 @@ Characteristics: #can-be-target
 * bodySite
   * ^definition = "Primary anatomical site where the cancer condition was first detected."
   * ^comment = "WG recommends ICD03, the WG will monitor possible next versions. It is required to choose the most specific code available, meaning the most detailed code in the hierarchical terminology that precisely identifies the body site."
-  * insert ObligationActorAndCode("http://hl7.eu/fhir/cancer-common/ActorDefinition/adult-solid-tumour-data-creator", #SHALL:populate-if-known)  
+  * insert ObligationActorAndCode("http://hl7.eu/fhir/cancer-common/ActorDefinition/adult-solid-tumour-data-creator", #SHALL:populate)  
   * insert ObligationDocumentation("The Adult Solid Tumour Data Creator SHALL populate this element when applicable to the type of condition reported.")
 * tumourGradeSystem 0..1 CodeableConcept "TumourGradeSystem"
 * tumourGradeSystem ^definition = "Classification system used to define tumour grade, describing how abnormal tumour cells and tissue appear under microscopic examination (e.g. Gleason for prostate cancer, FNCLCC for soft tissue sarcomas). The grading system provides an indication of the biological aggressiveness of the tumour."

@@ -2,7 +2,7 @@ Logical: ClinicalCancerProgression
 Id: ClinicalCancerProgression
 Title: "ClinicalCancerProgression"
 Description: """
-Logical model representing the longitudinal evolution of the cancer disease, documenting disease status and extent at a specific point in time. Derived from [Cancer_Common_Logical_Model_20261123.xlsx](https://github.com/hl7-eu/cancer-common/raw/refs/heads/master/_sources/Cancer_Common_Logical_Model_20261123.xlsx) (sheet ClinicalCancerProgression).
+Logical model representing the longitudinal evolution of the cancer disease, documenting disease status and extent at a specific point in time. Derived from [Cancer_Common_Logical_Model_20261228.xlsx](https://github.com/hl7-eu/cancer-common/raw/refs/heads/master/_sources/Cancer_Common_Logical_Model_20261228.xlsx) (sheet ClinicalCancerProgression).
 
 For guidance on how this logical model maps to HL7 FHIR and OMOP, refer to the [FHIR Model Map](fhirmap-clinicalcancerprogression.html)
 and [OMOP Model Map](omopmap-clinicalcancerprogression.html) pages.
@@ -19,7 +19,7 @@ Characteristics: #can-be-target
 * diseaseStatus 
   * ^definition = "Disease status at this time point (e.g. progression, stable disease, remission, recurrence)."
   * ^comment = "Choice: Progression | Stable Disease | Partial Remission | Complete Remission | Recurrence"
-  * insert ObligationActorAndCode("http://hl7.eu/fhir/cancer-common/ActorDefinition/adult-solid-tumour-data-creator", #SHALL:populate-if-known)  
+  * insert ObligationActorAndCode("http://hl7.eu/fhir/cancer-common/ActorDefinition/adult-solid-tumour-data-creator", #SHALL:populate)  
   * insert ObligationDocumentation("The Adult Solid Tumour Data Creator SHALL populate for the adult solid-tumour scenario.")
 * tumourGradeSystem 0..1 CodeableConcept "TumourGradeSystem"
 * tumourGradeSystem ^definition = "Classification system used to define tumour grade, describing how abnormal tumour cells and tissue appear under microscopic examination (e.g. Gleason for prostate cancer, FNCLCC for soft tissue sarcomas). The grading system provides an indication of the biological aggressiveness of the tumour."
