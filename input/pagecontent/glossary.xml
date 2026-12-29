@@ -156,7 +156,7 @@
           <p>It <strong>must</strong> have:</p>
           <ul>
             <li>A <strong>Type</strong>: the type of imaging procedure performed (e.g. thoracic MRI).</li>
-            <li>One or more <strong>BodySite</strong>: represents the body site on which the procedure was performed.</li>
+            <li>One or more <strong>BodySite</strong>: represents the body site on which the procedure was performed. Surgery includes both procedures intended to remove or treat the tumour and reconstructive procedures performed as part of the cancer care pathway.</li>
           </ul>
         </td>
         <td>
@@ -212,6 +212,9 @@
               </ul>
             </li>
             <li><em>SystemicTreatment</em>:
+              <p>
+                Represents systemic anti-cancer therapies administered to treat a cancer condition. It encompasses a broad range of treatment types, including chemotherapy, immunotherapy, targeted therapy and hormonal therapy, as well as other systemic therapies that do not fall under Surgery or Radiotherapy.
+              </p>
               <ul>
                 <li>It is characterized by:
                   <ul>
@@ -219,7 +222,7 @@
                     <li>A possible <strong>End Date</strong>: indicates the date on which the procedure was concluded. It should be present if the therapy is not <em>Ongoing</em>.</li>
                     <li>A possible <strong>Ongoing</strong>: indicates if the therapy is ongoing (in case of <em>immunotherapy</em> or <em>hormone therapy</em>).</li>
                     <li>An <strong>Intent</strong>: indicates if it is curative or not (so only to decrease the symptoms) for the <em>Cancer Condition</em>. It can be a choice from: <em>Definitive</em> and <em>Palliative</em>.</li>
-                    <li>A <strong>Type</strong>: specifies the category of the treatment (e.g. Chemotherapy, Immunotherapy, Targeted Therapy, or Hormonal Therapy)</li>
+                    <li>A <strong>Type</strong>: specifies the category of the systemic treatment (e.g. Chemotherapy, Immunotherapy, Targeted Therapy, or Hormonal Therapy).</li>
                   </ul>
                 </li>
                 <li>can have:
@@ -266,7 +269,7 @@
           </ul>
         </td>
       </tr>
-      
+
       <!-- Active Surveillance -->
       <tr id="concept-active-surveillance">
         <td><strong>ActiveSurveillance</strong></td>
