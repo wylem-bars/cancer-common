@@ -173,32 +173,18 @@
 
       <!-- Cancer Treatment --> 
       <tr id="concept-cancer-treatment">
-        <td><strong>CancerTreatment</strong> (Surgery, ActiveSurveillance, Radiotherapy, SystemicTreatment)</td>
+        <td><strong>CancerTreatment</strong> (Surgery, Radiotherapy, SystemicTreatment)</td>
         <td>
           <p>
             Represents either a single treatment or a multimodal set of procedures and therapies performed to treat the <em>CancerCondition</em> (i.e., the <em>CancerCondition (AtDiagnosis)</em> and, where applicable, the <em>ClinicalCancerProgression</em>).
           </p>
-          <p>It can be divided in 4 main types: </p>
+          <p>It can be divided in 3 main types: </p>
           <ul>
             <li><em>Surgery</em>: it is characterized by:
               <ul>
                 <li>A <strong>Date</strong>: indicates the date the procedure was performed.</li>
                 <li>One or more <strong>BodySite</strong>: represents the anatomical site where the procedure was performed.</li>
                 <li>An <strong>Intent</strong>: indicates if it is curative or not (so only to decrease the symptoms) for the <em>Cancer Condition</em>. It can be a choice from: <em>Definitive</em> and <em>Palliative</em>.</li>
-              </ul>
-            </li>
-            <li><em>ActiveSurveillance</em>:
-              <ul>
-                <li>It is characterized by:
-                  <ul>
-                    <li>A <strong>Start Date</strong>: indicates the starting date of the surveillance.</li>
-                  </ul>
-                </li>
-                <li>can have:
-                  <ul>
-                    <li>An <strong>End Date</strong>: indicates the date on which the surveillance was concluded.</li>
-                  </ul>
-                </li>
               </ul>
             </li>
             <li><em>Radiotherapy</em>:
@@ -277,6 +263,44 @@
           <ul>
             <li>A <em>Report</em> (in case the <em>Treatment</em> is a <em>Surgery</em>)</li>
             <li>a <em>Treatment Plan/Prescription</em> (in case of <em>Radiotherapy</em> or <em>SystemicTreatment</em>)</li>
+          </ul>
+        </td>
+      </tr>
+      
+      <!-- Active Surveillance -->
+      <tr id="concept-active-surveillance">
+        <td><strong>ActiveSurveillance</strong></td>
+        <td>
+          <p>
+            Represents a management strategy in which a <em>Cancer Condition</em> is monitored closely over time without initiating immediate active treatment. It involves regular clinical assessments to monitor the condition and detect potential changes that may require therapeutic intervention.
+          </p>
+          <p>It <strong>must</strong> have:</p>
+          <ul>
+            <li>A <strong>Start Date</strong>: indicates the date on which active surveillance begins.</li>
+          </ul>
+          <p>It <strong>can</strong> have:</p>
+          <ul>
+            <li>An <strong>End Date</strong>: indicates the date on which active surveillance is concluded.</li>
+          </ul>
+        </td>
+        <td>
+          <p>
+            <em>ActiveSurveillance</em> is distinct from <em>CancerTreatment</em>, as it does not involve a therapeutic intervention. It is also distinct from <em>FollowUp</em>, since it represents an intentional management strategy rather than the collection of the patient's clinical status.
+          </p>
+        </td>
+        <td>
+          <!-- No AKA for ActiveSurveillance -->
+        </td>
+        <td>
+          <p>Connected with:</p>
+          <ul>
+            <li>One <em>CancerConditionAtDiagnosis</em>, as the condition being monitored</li>
+            <li>A <em>CancerPatient</em>, as Subject</li>
+          </ul>
+          <p>Based on the availability in EHR, it can be connected with some other concepts as:</p>
+          <ul>
+            <li>One or more <em>Visits</em> (during which the surveillance assessments are performed)</li>
+            <li>One or more <em>Evidence</em> elements (supporting the assessment of the <em>Cancer Condition</em>)</li>
           </ul>
         </td>
       </tr>

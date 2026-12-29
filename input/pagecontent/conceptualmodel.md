@@ -16,8 +16,9 @@ The model captures the main elements of a typical cancer journey:
 *	the patient as the subject of care;
 * the diagnosis of one or more cancer conditions;
 * staging assessments associated with each condition;
-*	treatments administered with an explicit intent;
-*	treatment response evaluations based on clinical evidence;
+* treatment interventions administered with an explicit intent;
+* active surveillance strategies used to monitor the cancer condition over time;
+* treatment response evaluations based on clinical evidence;
 *	clinical progression of the disease over time;
 *	follow-up information summarising the patient's most recent known status.
 
@@ -59,6 +60,7 @@ Each cancer condition:
 
 - is usually associated with one or two **CancerStages** (at least the Clinical Stage);
 - may be treated by one or more **CancerTreatments**;
+- may be managed through **ActiveSurveillance**;
 - may evolve over time through **ClinicalCancerProgression**.
 
 Although the model supports multiple cancer conditions for the same patient, it considers each condition independently.
@@ -79,14 +81,26 @@ A **CancerTreatment** represents an intervention or combination of interventions
 
 Each treatment has an explicit **intent** (e.g. curative, palliative) and may be administered alone or in combination with other treatments.
 
-The model distinguishes four main cancer treatment categories:
+The model distinguishes three main cancer treatment categories:
 
 - **Surgery**
 - **Radiotherapy**
 - **SystemicTreatment**
-- **ActiveSurveillance**
 
 A cancer condition can be associated with one or more treatments over time.
+
+#### ActiveSurveillance
+
+**ActiveSurveillance** represents a management strategy in which a cancer condition is monitored closely over time without initiating immediate active treatment.
+
+It involves regular clinical assessments to monitor the condition and detect potential changes that may require therapeutic intervention.
+
+It is characterised by:
+
+- **Start Date**: the date on which active surveillance begins.
+- **End Date** (optional): the date on which active surveillance is concluded.
+
+Active surveillance is distinct from both cancer treatment and routine follow-up. It represents an intentional management strategy for a cancer condition, rather than a therapeutic intervention or simply the collection of follow-up information.
 
 #### OverallCancerTreatmentResponse
 

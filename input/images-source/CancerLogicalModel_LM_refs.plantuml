@@ -65,7 +65,8 @@ CancerTreatment --> ClinicalCancerProgression
 CancerTreatment <|-- Radiotherapy
 CancerTreatment <|-- SystemicTreatment
 CancerTreatment <|-- Surgery
-CancerTreatment <|-- ActiveSurveillance
+CancerConditionAtDiagnosis <-- ActiveSurveillance
+CancerPatient <-- ActiveSurveillance
 note bottom of ActiveSurveillance
 Applicable only before 
 ClinicalCancerProgression.
