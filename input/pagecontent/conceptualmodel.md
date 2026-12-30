@@ -4,8 +4,6 @@ The European Cancer Common Conceptual Model represents the foundational layer of
 
 The conceptual model establishes a **common semantic backbone** that can be consistently reused across different technical representations and standards. It defines *the core cancer concepts* and *how they relate to each other* throughout the cancer journey, independently of implementation and technology choices.
 
-The initial scope considers **one cancer condition at a time** to limit modelling complexity and ensure feasibility in early iterations.
-
 The [Logical Model](logicalmodels.html) further refines this conceptual backbone.
 
 ### Overview
@@ -164,7 +162,6 @@ The following modelling assumptions apply to the first version of the European C
     *	they may be available in electronic format in EHR systems, even if not systematically;
     *	they help identify the **source of information** or the **basis of a clinical decision**.
 *	To avoid unnecessary complexity, the conceptual diagrams connect blue shapes only to the main concept or attribute they inform, indicating possible EHR sources. 
-*	Although the conceptual model supports concurrent cancer conditions, the initial phase considers **only one cancer condition at a time** to limit modelling complexity.
 
 ### Temporal Representation
 
