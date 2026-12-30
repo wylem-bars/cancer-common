@@ -15,5 +15,8 @@ Characteristics: #can-be-target
 * type ^definition = "Type of imaging procedure performed (e.g. thoracic MRI)."
 * type ^comment = "It represents the type of imaging procedure performed (e.g. thoracic MRI)"
 * bodySite 1..* CodeableConcept "BodySite"
-* bodySite ^definition =  "Anatomical site(s) on which the imaging procedure was performed."
-* bodySite ^comment = "It represents the body site on which the procedure was performed."
+* bodySite
+  * ^definition =  "Anatomical site(s) on which the imaging procedure was performed."
+  * ^comment = "It represents the body site on which the procedure was performed."
+  * insert ObligationActorAndCode("http://hl7.eu/fhir/cancer-common/ActorDefinition/adult-solid-tumour-data-creator", #SHALL:populate)  
+  * insert ObligationDocumentation("The Adult Solid Tumour Data Creator SHALL populate this element.")
