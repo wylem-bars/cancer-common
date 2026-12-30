@@ -35,3 +35,26 @@ These examples are provided for illustration purposes and are not intended to re
 ### Representation of stage information
 
 The stage information itself is **not represented as a single atomic field**.
+
+## Follow-up and Vital Status
+
+The `FollowUp` logical model represents the assessment of a patient's status at a specific follow-up visit, including vital status, evidence of disease, and, when applicable, information related to the patient's death.
+
+### Representation of cause-of-death information
+
+The `CauseOfDeath` element is optional (0..1), as cause-of-death information may not always be available in real-world Electronic Health Record (EHR) systems.
+
+Two separate invariants are therefore defined to distinguish between data consistency and data completeness:
+
+- **Consistency constraint (error):** `CauseOfDeath` must not be populated when `VitalStatus` is not `Dead`. This prevents the recording of cause-of-death information in an inconsistent clinical context.
+- **Data completeness expectation (warning):** `CauseOfDeath` is expected when `VitalStatus` is `Dead`, but its absence does not constitute a validation error, since this information may be unavailable in the source system.
+
+This approach ensures that inconsistent information is prevented while accommodating differences in data availability across healthcare systems.
+
+### Representation of death date
+
+The `DeathDate` element is optional (0..1) at the logical model level, but is expected when `VitalStatus` is `Dead`.
+
+Unlike cause-of-death information, the date of death is generally recorded in clinical and administrative systems. Its absence is therefore considered a data completeness issue that warrants an **error** severity rather than a warning.
+
+Additionally, `DeathDate` must not be populated when `VitalStatus` is `Alive`, as this would represent an inconsistency in the patient's vital status.

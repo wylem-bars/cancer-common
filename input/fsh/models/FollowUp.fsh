@@ -13,6 +13,7 @@ Characteristics: #can-be-target
 * obeys lfu-2
 * obeys lfu-3
 * obeys lfu-4
+* obeys lfu-5
 * subject 1..1 CancerPatient "Patient Reference"
 * subject ^definition = "Reference to the patient (subject) for whom follow-up information is recorded."
 * vitalStatus 1..1 CodeableConcept "VitalStatus"
@@ -36,8 +37,12 @@ Expression: "(vitalStatus.where(text = 'Alive').exists()) = evidenceOfDisease.ex
 Severity: #error
 Invariant: lfu-2
 Description: "CauseOfDeath must be present if VitalStatus is Dead; otherwise, it must not be present."
-Expression: "(vitalStatus.where(text = 'Dead').exists()) = causeOfDeath.exists()"
+Expression: "vitalStatus.where(text = 'Dead').exists() or causeOfDeath.empty()"
 Severity: #error
+Invariant: lfu-5
+Description: "CauseOfDeath must be present if VitalStatus is Dead; otherwise, it must not be present."
+Expression: "(vitalStatus.where(text = 'Dead').exists()) implies causeOfDeath.exists()"
+Severity: #warning
 Invariant: lfu-3
 Description: "DeathDate must be present if VitalStatus is Dead; otherwise, it must not be present."
 Expression: "(vitalStatus.where(text = 'Dead').exists()) = deathDate.exists()"
