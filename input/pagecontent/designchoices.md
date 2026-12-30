@@ -36,9 +36,25 @@ These examples are provided for illustration purposes and are not intended to re
 
 The stage information itself is **not represented as a single atomic field**.
 
-## Follow-up and Vital Status
+## Data Availability Considerations
 
-The `FollowUp` logical model represents the assessment of a patient's status at a specific follow-up visit, including vital status, evidence of disease, and, when applicable, information related to the patient's death.
+The logical models defined by this guide are intended to support the exchange and reuse of cancer-related information across heterogeneous European healthcare systems. However, the availability and granularity of clinical information may vary between countries, healthcare providers, and Electronic Health Record (EHR) systems.
+
+Consequently, the cardinality and validation constraints of certain elements must account for the information that can realistically be collected and exchanged by source systems. The guide aims to avoid forcing implementations to populate unavailable information with inferred, assumed, or artificially generated values, while maintaining a minimum level of data consistency and completeness.
+
+### Representation of sex and gender information
+
+The logical model distinguishes between *sexAtBirth* and *observedSexGender*. However, many European EHR systems record only a single administrative sex/gender field and do not systematically collect sex at birth as a separate data element.
+
+Requiring *sexAtBirth* would therefore force implementations to provide an inferred or artificially populated value when this information is not available in the source system.
+
+To accommodate these differences in data availability:
+
+- Both *sexAtBirth* and *observedSexGender* have a cardinality of **0..1**, allowing either element to be absent when the corresponding information is not available.
+- The absence of *sexAtBirth* generates a **warning**, indicating that this information is expected but may not be available in the source system.
+- An **error** invariant ensures that at least one of the two elements (*sexAtBirth* or *observedSexGender*) is populated.
+
+This approach preserves the distinction between the two concepts while allowing implementations to represent the information actually available in their source systems, without introducing fabricated or inferred values.
 
 ### Representation of cause-of-death information
 
