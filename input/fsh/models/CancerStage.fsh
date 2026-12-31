@@ -15,8 +15,8 @@ Characteristics: #can-be-target
 * obeys cs-nontnm-1
 * subject 1..1 CancerPatient "Subject"
 * subject ^definition = "Reference to the patient (subject) affected by the cancer condition at first diagnosis for which the stage is reported."
-* cancerConditionAtDiagnosisReference 1..1 CancerConditionAtDiagnosis "CancerCondition AtDiagnosis Reference"
-* cancerConditionAtDiagnosisReference ^definition = "Reference to the cancer condition at first diagnosis for which the stage is reported."
+* stagedCondition 1..1 CancerConditionAtDiagnosis "Staged Condition"
+* stagedCondition ^definition = "Reference to the cancer condition at first diagnosis for which the stage is reported."
 * classificationType 0..1 CodeableConcept "ClassificationType"
 * classificationType ^definition = "Staging classification system used when the staging system needs to be explicitly identified (e.g. TNM)."
 * classificationType ^comment = "For TNM, this element should be populated with 'TNM'. For single-value systems, it may be omitted when the system/measure is represented through stageComponent.code."

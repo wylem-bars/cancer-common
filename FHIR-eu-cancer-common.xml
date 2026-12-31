@@ -6,6 +6,7 @@
 <artifactPageExtension value="-examples"/>
 <artifactPageExtension value="-mappings"/>
 <artifact id="StructureDefinition/ActiveSurveillance" key="StructureDefinition-ActiveSurveillance" name="Active Surveillance"/>
+<artifact id="ActorDefinition/AdultSolidTumourDataCreator" key="ActorDefinition-AdultSolidTumourDataCreator" name="Adult Solid Tumour Data Creator"/>
 <artifact deprecated="true" id="Binary/CancerConditionAtDiagnosis1-Example" key="Binary-CancerConditionAtDiagnosis1-Example" name="Cancer Condition at Diagnosis Example"/>
 <artifact id="StructureDefinition/CancerPatient" key="StructureDefinition-CancerPatient" name="Cancer Patient"/>
 <artifact deprecated="true" id="Binary/CancerPatient1-Example" key="Binary-CancerPatient1-Example" name="Cancer Patient Example"/>

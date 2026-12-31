@@ -13,8 +13,8 @@ Characteristics: #can-be-target
 * obeys ccp-2
 * subject 1..1 CancerPatient "Subject"
 * subject ^definition = "Reference to the patient (subject) affected by the cancer condition at first diagnosis to which this progression refers."
-* cancerConditionAtDiagnosisReference 1..1 CancerConditionAtDiagnosis "CancerConditionReference"
-* cancerConditionAtDiagnosisReference ^definition = "Reference to the original cancer condition at diagnosis to which this progression refers."
+* progressedCondition 1..1 CancerConditionAtDiagnosis "Progressed Condition"
+* progressedCondition ^definition = "Reference to the original cancer condition at diagnosis to which this progression refers."
 * diseaseStatus 0..1 CodeableConcept "DiseaseStatus"
 * diseaseStatus 
   * ^definition = "Disease status at this time point (e.g. progression, stable disease, remission, recurrence)."

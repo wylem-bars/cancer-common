@@ -7,7 +7,7 @@ The following examples illustrate Clinical Cancer Progression records.
 | Element | Example Value | Data Type |
 |---|---|---|
 | `subject` | [CancerPatient1-Example](StructureDefinition-CancerPatient.html#example-1-cancer-patient) | `CancerPatient` |
-| `cancerConditionAtDiagnosisReference` | [CancerConditionAtDiagnosis1-Example](StructureDefinition-CancerConditionAtDiagnosis.html#example-1-cancer-condition-at-diagnosis) | `CancerConditionAtDiagnosis` |
+| `progressedCondition` | [CancerConditionAtDiagnosis1-Example](StructureDefinition-CancerConditionAtDiagnosis.html#example-1-cancer-condition-at-diagnosis) | `CancerConditionAtDiagnosis` |
 | `diseaseStatus` | Complete Remission (text) | `CodeableConcept` |
 | `assertedDate` | 2018-10-30 | `dateTime` |
 
@@ -18,7 +18,7 @@ The optional elements `tumourGradeSystem`, `tumourGradeValue`, `extentType`, `lo
 | Element | Example Value | Data Type |
 |---|---|---|
 | `subject` | [CancerPatient1-Example](StructureDefinition-CancerPatient.html#example-1-cancer-patient) | `CancerPatient` |
-| `cancerConditionAtDiagnosisReference` | [CancerConditionAtDiagnosis1-Example](StructureDefinition-CancerConditionAtDiagnosis.html#example-1-cancer-condition-at-diagnosis) | `CancerConditionAtDiagnosis` |
+| `progressedCondition` | [CancerConditionAtDiagnosis1-Example](StructureDefinition-CancerConditionAtDiagnosis.html#example-1-cancer-condition-at-diagnosis) | `CancerConditionAtDiagnosis` |
 | `diseaseStatus` | Complete Remission (text) | `CodeableConcept` |
 | `assertedDate` | 2019-02-28 | `dateTime` |
 
@@ -29,7 +29,7 @@ The optional elements `tumourGradeSystem`, `tumourGradeValue`, `extentType`, `lo
 | Element | Example Value | Data Type |
 |---|---|---|
 | `subject` | [CancerPatient1-Example](StructureDefinition-CancerPatient.html#example-1-cancer-patient) | `CancerPatient` |
-| `cancerConditionAtDiagnosisReference` | [CancerConditionAtDiagnosis1-Example](StructureDefinition-CancerConditionAtDiagnosis.html#example-1-cancer-condition-at-diagnosis) | `CancerConditionAtDiagnosis` |
+| `progressedCondition` | [CancerConditionAtDiagnosis1-Example](StructureDefinition-CancerConditionAtDiagnosis.html#example-1-cancer-condition-at-diagnosis) | `CancerConditionAtDiagnosis` |
 | `diseaseStatus` | Complete Remission (text) | `CodeableConcept` |
 | `assertedDate` | 2019-05-30 | `dateTime` |
 
@@ -40,7 +40,7 @@ The optional elements `tumourGradeSystem`, `tumourGradeValue`, `extentType`, `lo
 | Element | Example Value | Data Type |
 |---|---|---|
 | `subject` | [CancerPatient1-Example](StructureDefinition-CancerPatient.html#example-1-cancer-patient) | `CancerPatient` |
-| `cancerConditionAtDiagnosisReference` | [CancerConditionAtDiagnosis1-Example](StructureDefinition-CancerConditionAtDiagnosis.html#example-1-cancer-condition-at-diagnosis) | `CancerConditionAtDiagnosis` |
+| `progressedCondition` | [CancerConditionAtDiagnosis1-Example](StructureDefinition-CancerConditionAtDiagnosis.html#example-1-cancer-condition-at-diagnosis) | `CancerConditionAtDiagnosis` |
 | `diseaseStatus` | Recurrence (text) | `CodeableConcept` |
 | `assertedDate` | 2019-08-31 | `dateTime` |
 | `extentType` | Loco-regional (text) | `CodeableConcept` |
@@ -53,7 +53,7 @@ The optional elements `tumourGradeSystem`, `tumourGradeValue` and `metastaticSit
 | Element | Example Value | Data Type |
 |---|---|---|
 | `subject` | [CancerPatient1-Example](StructureDefinition-CancerPatient.html#example-1-cancer-patient) | `CancerPatient` |
-| `cancerConditionAtDiagnosisReference` | [CancerConditionAtDiagnosis1-Example](StructureDefinition-CancerConditionAtDiagnosis.html#example-1-cancer-condition-at-diagnosis) | `CancerConditionAtDiagnosis` |
+| `progressedCondition` | [CancerConditionAtDiagnosis1-Example](StructureDefinition-CancerConditionAtDiagnosis.html#example-1-cancer-condition-at-diagnosis) | `CancerConditionAtDiagnosis` |
 | `diseaseStatus` | Partial Remission (text) | `CodeableConcept` |
 | `assertedDate` | 2020-01-02 | `dateTime` |
 | `extentType` | Loco-regional (text) | `CodeableConcept` |
@@ -66,7 +66,7 @@ The optional elements `tumourGradeSystem`, `tumourGradeValue` and `metastaticSit
 | Element | Example Value | Data Type |
 |---|---|---|
 | `subject` | [CancerPatient1-Example](StructureDefinition-CancerPatient.html#example-1-cancer-patient) | `CancerPatient` |
-| `cancerConditionAtDiagnosisReference` | [CancerConditionAtDiagnosis1-Example](StructureDefinition-CancerConditionAtDiagnosis.html#example-1-cancer-condition-at-diagnosis) | `CancerConditionAtDiagnosis` |
+| `progressedCondition` | [CancerConditionAtDiagnosis1-Example](StructureDefinition-CancerConditionAtDiagnosis.html#example-1-cancer-condition-at-diagnosis) | `CancerConditionAtDiagnosis` |
 | `diseaseStatus` | Progression (text) | `CodeableConcept` |
 | `assertedDate` | 2020-04-15 | `dateTime` |
 | `extentType` | Metastatic (text) | `CodeableConcept` |

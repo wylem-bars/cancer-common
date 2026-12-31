@@ -7,7 +7,7 @@ The following examples illustrate Cancer Stage records.
 | Element | Example Value | Data Type |
 |---|---|---|
 | `subject` | [CancerPatient1-Example](StructureDefinition-CancerPatient.html#example-1-cancer-patient) | `CancerPatient` |
-| `cancerConditionAtDiagnosisReference` | [CancerConditionAtDiagnosis1-Example](StructureDefinition-CancerConditionAtDiagnosis.html#example-1-cancer-condition-at-diagnosis) | `CancerConditionAtDiagnosis` |
+| `stagedCondition` | [CancerConditionAtDiagnosis1-Example](StructureDefinition-CancerConditionAtDiagnosis.html#example-1-cancer-condition-at-diagnosis) | `CancerConditionAtDiagnosis` |
 | `classificationType` | TNM (text) | `CodeableConcept` |
 | `stage[1]` → `code` | T category (text) | `CodeableConcept` |
 | `stage[1]` → `value` | T2 (text) | `CodeableConcept` |
@@ -25,7 +25,7 @@ The three `stage` entries are the T, N and M components of the TNM classificatio
 | Element | Example Value | Data Type |
 |---|---|---|
 | `subject` | [CancerPatient1-Example](StructureDefinition-CancerPatient.html#example-1-cancer-patient) | `CancerPatient` |
-| `cancerConditionAtDiagnosisReference` | [CancerConditionAtDiagnosis1-Example](StructureDefinition-CancerConditionAtDiagnosis.html#example-1-cancer-condition-at-diagnosis) | `CancerConditionAtDiagnosis` |
+| `stagedCondition` | [CancerConditionAtDiagnosis1-Example](StructureDefinition-CancerConditionAtDiagnosis.html#example-1-cancer-condition-at-diagnosis) | `CancerConditionAtDiagnosis` |
 | `classificationType` | TNM (text) | `CodeableConcept` |
 | `stage[1]` → `code` | T category (text) | `CodeableConcept` |
 | `stage[1]` → `value` | T2 (text) | `CodeableConcept` |
