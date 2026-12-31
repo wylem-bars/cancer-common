@@ -1,4 +1,4 @@
-Instance: AdultSolidTumourDataCreator
+Instance: adult-solid-tumour-data-creator
 InstanceOf: ActorDefinition
 Usage: #definition
 Description: "An actor responsible for creating adult solid tumour cancer data according to the requirements of this implementation guide."
